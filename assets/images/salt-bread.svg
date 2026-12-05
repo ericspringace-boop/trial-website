@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="600" height="480">
+  <rect width="600" height="480" fill="#efe6d8"/>
+  <!-- Wooden board -->
+  <rect x="60" y="310" width="480" height="120" rx="24" fill="#c79b6d"/>
+  <!-- Ceramic plate -->
+  <ellipse cx="300" cy="315" rx="195" ry="52" fill="#faf6f0" stroke="#dfd2c0" stroke-width="4"/>
+  <ellipse cx="300" cy="310" rx="155" ry="36" fill="#f3ece1"/>
+  <!-- Shio Pan (Salt Bread) Crescent -->
+  <path d="M155 295 Q175 185 300 175 Q425 185 445 295 Q380 330 300 330 Q220 330 155 295 Z" fill="#e0a960" stroke="#b97832" stroke-width="4"/>
+  <!-- Crispy golden bottom crust -->
+  <path d="M160 296 Q300 340 440 296 Q430 318 300 328 Q170 318 160 296 Z" fill="#9c5a1e"/>
+  <!-- Rolled dough ridges -->
+  <path d="M225 190 Q245 255 235 320" fill="none" stroke="#c4833b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M300 176 Q308 250 300 326" fill="none" stroke="#c4833b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M375 190 Q355 255 365 320" fill="none" stroke="#c4833b" stroke-width="4" stroke-linecap="round"/>
+  <!-- Highlight sheen -->
+  <path d="M210 215 Q295 185 385 215" fill="none" stroke="#f5cfa0" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <!-- Flaky Kusamba Sea Salt Crystals -->
+  <g fill="#ffffff" stroke="#e2d9cc" stroke-width="1">
+    <polygon points="278,210 285,205 290,213 281,217"/>
+    <polygon points="310,204 318,200 322,208 313,211"/>
+    <polygon points="294,225 302,222 305,230 296,232"/>
+    <polygon points="334,218 340,214 344,221 336,224"/>
+    <polygon points="258,224 265,220 268,228 260,230"/>
+  </g>
+  <!-- Warm steam wisps -->
+  <path d="M240 140 Q230 115 245 95" fill="none" stroke="#b85d3b" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+  <path d="M305 130 Q315 105 300 85" fill="none" stroke="#b85d3b" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+  <path d="M365 142 Q355 118 370 98" fill="none" stroke="#b85d3b" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+</svg>

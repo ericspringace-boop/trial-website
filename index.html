@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teduh Bakehouse — Coffee, Salt Bread &amp; Chill Hangout in Renon, Denpasar</title>
+  <meta name="description" content="Freshly baked Japanese-style salt bread (shio pan), specialty Indonesian coffee, and a breezy garden hangout spot in Renon, Denpasar, Bali.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Teduh Bakehouse Home">
+        <span class="brand-mark" aria-hidden="true">🥐</span>
+        <span class="brand-text">
+          <strong>Teduh</strong>
+          <small>Renon · Denpasar</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#salt-bread">Salt Bread</a>
+        <a href="#menu">Menu</a>
+        <a href="#space">The Space</a>
+        <a href="#visit">Visit Renon</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-ghost tray-btn" id="openTrayBtn" aria-label="Open order tray">
+          <span>Tray</span>
+          <span class="tray-count" id="trayCount">0</span>
+        </button>
+        <button type="button" class="btn btn-primary" id="openReserveBtn">Reserve a Spot</button>
+        <button type="button" class="menu-toggle" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden>
+      <a href="#salt-bread" class="mobile-nav-link">Salt Bread</a>
+      <a href="#menu" class="mobile-nav-link">Menu</a>
+      <a href="#space" class="mobile-nav-link">The Space</a>
+      <a href="#visit" class="mobile-nav-link">Visit Renon</a>
+      <button type="button" class="btn btn-primary mobile-reserve-btn" id="mobileReserveBtn">Reserve a Spot</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill" id="liveStatusPill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="liveStatusText">Checking Bali hours…</span>
+          </div>
+
+          <h1>Warm salt bread, slow coffee &amp; shady afternoons in Renon.</h1>
+          <p class="hero-lead">
+            Tucked under frangipani trees on Jl. Puputan Renon, <strong>Teduh Bakehouse</strong> pairs crispy-bottomed Japanese <em>shio pan</em> finished with Kusamba sea salt and single-origin Indonesian coffee—made for unhurried mornings, WFC sessions, and golden-hour catch-ups.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#menu" class="btn btn-primary btn-lg">Explore Menu</a>
+            <button type="button" class="btn btn-outline btn-lg" id="heroReserveBtn">Book a Chill Table</button>
+          </div>
+
+          <ul class="hero-highlights" aria-label="Cafe highlights">
+            <li>
+              <strong>3 Fresh Batches Daily</strong>
+              <span>08:00 · 11:00 · 15:00 WITA</span>
+            </li>
+            <li>
+              <strong>WFC &amp; Hangout Ready</strong>
+              <span>100 Mbps Wi-Fi &amp; outlets</span>
+            </li>
+            <li>
+              <strong>Heart of Renon</strong>
+              <span>3 mins from Bajra Sandhi</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-image-frame">
+            <img src="assets/images/cafe-space.svg" alt="Sunlit indoor-outdoor wooden tables and lush tropical plants at Teduh Bakehouse in Renon, Denpasar" width="640" height="760">
+            <div class="floating-card">
+              <span class="floating-badge">Out of the Oven</span>
+              <p id="nextBakeText">Next warm salt bread batch at <strong>11:00 WITA</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Salt Bread Spotlight -->
+    <section class="section salt-bread-section" id="salt-bread">
+      <div class="container">
+        <div class="split-showcase">
+          <div class="showcase-image-wrap">
+            <img src="assets/images/salt-bread.svg" alt="Golden crispy Japanese salt bread (shio pan) topped with flaky sea salt on a handmade ceramic plate" loading="lazy" width="600" height="480">
+            <div class="bake-schedule-card">
+              <h3>Daily Bake Schedule</h3>
+              <div class="bake-times" id="bakeSchedule">
+                <div class="bake-slot" data-hour="8">
+                  <span class="time">08:00</span>
+                  <span class="label">Morning Batch</span>
+                </div>
+                <div class="bake-slot" data-hour="11">
+                  <span class="time">11:00</span>
+                  <span class="label">Midday Batch</span>
+                </div>
+                <div class="bake-slot" data-hour="15">
+                  <span class="time">15:00</span>
+                  <span class="label">Sore Batch</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase-copy">
+            <span class="eyebrow">Signature Bake · Roti Garam</span>
+            <h2>Crisp, buttery base. Pillowy center. Kusamba sea salt.</h2>
+            <p>
+              Our <em>shio pan</em> is hand-rolled with cultured French butter that melts into the oven tray, frying the bottom into a golden, shattering crust while keeping the inside cloud-soft. Finished with hand-harvested sea salt crystals from Kusamba, East Bali.
+            </p>
+
+            <div class="flavor-list">
+              <div class="flavor-item">
+                <div>
+                  <h4>Original Sea Salt Butter</h4>
+                  <p>Cultured butter core, crispy golden base, Kusamba sea salt flakes.</p>
+                </div>
+                <div class="flavor-action">
+                  <span class="price">Rp 22.000</span>
+                  <button type="button" class="btn btn-sm btn-outline add-item-btn" data-id="original-shio">Add</button>
+                </div>
+              </div>
+
+              <div class="flavor-item">
+                <div>
+                  <h4>Truffle Honey &amp; Sea Salt</h4>
+                  <p>Drizzled with Bali wildflower honey &amp; subtle black truffle aroma.</p>
+                </div>
+                <div class="flavor-action">
+                  <span class="price">Rp 28.000</span>
+                  <button type="button" class="btn btn-sm btn-outline add-item-btn" data-id="truffle-shio">Add</button>
+                </div>
+              </div>
+
+              <div class="flavor-item">
+                <div>
+                  <h4>Roasted Garlic &amp; Herb</h4>
+                  <p>Confit garlic butter, chopped parsley, and toasted parmesan crust.</p>
+                </div>
+                <div class="flavor-action">
+                  <span class="price">Rp 26.000</span>
+                  <button type="button" class="btn btn-sm btn-outline add-item-btn" data-id="garlic-shio">Add</button>
+                </div>
+              </div>
+
+              <div class="flavor-item">
+                <div>
+                  <h4>Dark Chocolate Sea Salt</h4>
+                  <p>70% Tabanan single-origin cacao batons baked inside salted dough.</p>
+                </div>
+                <div class="flavor-action">
+                  <span class="price">Rp 28.000</span>
+                  <button type="button" class="btn btn-sm btn-outline add-item-btn" data-id="choco-shio">Add</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">Coffee &amp; Kitchen</span>
+            <h2>Crafted for slow sips &amp; warm bites.</h2>
+          </div>
+          <div class="menu-filters" role="tablist" aria-label="Filter menu by category">
+            <button type="button" class="filter-tab is-active" data-category="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-tab" data-category="coffee" role="tab" aria-selected="false">Coffee</button>
+            <button type="button" class="filter-tab" data-category="salt-bread" role="tab" aria-selected="false">Salt Bread</button>
+            <button type="button" class="filter-tab" data-category="non-coffee" role="tab" aria-selected="false">Non-Coffee</button>
+          </div>
+        </div>
+
+        <div class="coffee-feature-banner">
+          <img src="assets/images/coffee-drinks.svg" alt="Iced specialty oat latte and ceramic pour-over coffee on a terrazzo table" loading="lazy" width="500" height="360">
+          <div class="coffee-feature-text">
+            <span class="tag-pill">Beans of the Month</span>
+            <h3>Kintamani Natural &amp; Gayo Espresso</h3>
+            <p>
+              We roast weekly in small batches—bright citrus and brown-sugar notes for filter pour-overs, and velvety chocolate-caramel body for milk drinks. Oat &amp; soy milk always available.
+            </p>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- The Chill Space Section -->
+    <section class="section space-section" id="space">
+      <div class="container">
+        <div class="space-header">
+          <span class="eyebrow">Suasana di Renon</span>
+          <h2>Find your favorite corner to hang out.</h2>
+          <p>Whether you're catching up with friends after a morning jog at Lapangan Renon, reading a book, or working remotely for the afternoon, there’s a spot with your pace.</p>
+        </div>
+
+        <div class="space-switcher">
+          <div class="space-tabs" role="tablist" aria-label="Cafe seating zones">
+            <button type="button" class="space-tab is-active" data-zone="garden" role="tab" aria-selected="true">
+              <span class="zone-icon" aria-hidden="true">🌿</span>
+              <span>Garden Courtyard</span>
+            </button>
+            <button type="button" class="space-tab" data-zone="lounge" role="tab" aria-selected="false">
+              <span class="zone-icon" aria-hidden="true">💻</span>
+              <span>AC Work Lounge</span>
+            </button>
+            <button type="button" class="space-tab" data-zone="vinyl" role="tab" aria-selected="false">
+              <span class="zone-icon" aria-hidden="true">🎧</span>
+              <span>Vinyl &amp; Brew Bar</span>
+            </button>
+          </div>
+
+          <div class="space-panel" id="spacePanel">
+            <!-- Updated dynamically by script.js -->
+          </div>
+        </div>
+
+        <div class="amenities-grid">
+          <div class="amenity-card">
+            <strong>100 Mbps Fiber Wi-Fi</strong>
+            <span>Reliable connection for calls &amp; deep work</span>
+          </div>
+          <div class="amenity-card">
+            <strong>Outlets at Every Table</strong>
+            <span>Indoor &amp; shaded courtyard power access</span>
+          </div>
+          <div class="amenity-card">
+            <strong>Pet-Friendly Patio</strong>
+            <span>Water bowls &amp; treats for furry friends</span>
+          </div>
+          <div class="amenity-card">
+            <strong>Easy Renon Parking</strong>
+            <span>Dedicated scooter &amp; car bays on-site</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit Us in Renon Section -->
+    <section class="section visit-section" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-info">
+          <span class="eyebrow">Visit Us</span>
+          <h2>See you in Renon, Denpasar.</h2>
+          <p class="visit-desc">
+            Located on a quiet, tree-lined stretch near Lapangan Puputan Margarana. Drop by for a warm morning salt bread or stay till evening.
+          </p>
+
+          <dl class="visit-details">
+            <div>
+              <dt>Address</dt>
+              <dd>Jl. Puputan Renon No. 48, Renon, Denpasar Selatan, Bali 80235</dd>
+            </div>
+            <div>
+              <dt>Opening Hours</dt>
+              <dd>Every day · 07:30 – 22:00 WITA</dd>
+            </div>
+            <div>
+              <dt>WhatsApp &amp; Pre-Order</dt>
+              <dd><a href="tel:+6281234567890">+62 812-3456-7890</a></dd>
+            </div>
+            <div>
+              <dt>Instagram</dt>
+              <dd><a href="#visit" aria-label="Instagram handle @teduh.renon">@teduh.renon</a></dd>
+            </div>
+          </dl>
+
+          <div class="visit-actions">
+            <a href="https://maps.google.com/?q=Renon+Denpasar+Bali" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open in Google Maps</a>
+            <button type="button" class="btn btn-outline" id="visitReserveBtn">Reserve a Table</button>
+          </div>
+        </div>
+
+        <div class="renon-map-card" aria-label="Illustrated map of Renon, Denpasar showing Teduh Bakehouse">
+          <div class="map-visual">
+            <div class="map-road road-horizontal"><span>Jl. Puputan Renon</span></div>
+            <div class="map-road road-vertical"><span>Jl. Raya Puputan</span></div>
+            <div class="map-park">
+              <span>🌳 Lapangan Puputan Renon</span>
+              <small>Bajra Sandhi Monument (3 min walk)</small>
+            </div>
+            <div class="map-pin">
+              <span class="pin-pulse" aria-hidden="true"></span>
+              <span class="pin-label">🥐 Teduh Bakehouse (No. 48)</span>
+            </div>
+            <div class="map-landmark landmark-sanur">→ 5 mins to Sanur</div>
+          </div>
+          <p class="map-caption">Tip: Enter via Jl. Puputan Renon—look for the terracotta gate and frangipani trees.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Teduh Bakehouse</strong>
+        <p>Coffee, freshly baked salt bread &amp; slow afternoons in Renon, Denpasar.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#salt-bread">Salt Bread</a>
+        <a href="#menu">Menu</a>
+        <a href="#space">The Space</a>
+        <a href="#visit">Visit Renon</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="currentYear">2026</span> Teduh Bakehouse Renon. Crafted with plain HTML, CSS &amp; JS.</p>
+    </div>
+  </footer>
+
+  <!-- Order Tray Modal -->
+  <dialog class="modal-dialog" id="trayDialog" aria-labelledby="trayDialogTitle">
+    <div class="dialog-header">
+      <h3 id="trayDialogTitle">Your Order Tray</h3>
+      <button type="button" class="dialog-close" data-close-dialog="trayDialog" aria-label="Close tray">&times;</button>
+    </div>
+    <div class="dialog-body">
+      <div id="trayItemsContainer" class="tray-items">
+        <!-- Populated by script.js -->
+      </div>
+      <div class="tray-summary" id="traySummary" hidden>
+        <div class="tray-total-row">
+          <span>Total</span>
+          <strong id="trayTotal">Rp 0</strong>
+        </div>
+        <form id="trayOrderForm" class="stack-form">
+          <label>
+            Your Name
+            <input type="text" id="orderName" required placeholder="e.g. Made / Nadia">
+          </label>
+          <label>
+            Pickup or Dine-in
+            <select id="orderType">
+              <option value="Dine-in (Chill at Cafe)">Dine-in (Chill at Cafe)</option>
+              <option value="Pickup at Counter">Pickup at Counter</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn-primary btn-full">Confirm Pre-Order</button>
+        </form>
+      </div>
+      <div id="traySuccessMsg" class="success-box" hidden></div>
+    </div>
+  </dialog>
+
+  <!-- Table Reservation Modal -->
+  <dialog class="modal-dialog" id="reserveDialog" aria-labelledby="reserveDialogTitle">
+    <div class="dialog-header">
+      <h3 id="reserveDialogTitle">Reserve a Chill Spot</h3>
+      <button type="button" class="dialog-close" data-close-dialog="reserveDialog" aria-label="Close reservation dialog">&times;</button>
+    </div>
+    <div class="dialog-body">
+      <form id="reserveForm" class="stack-form">
+        <label>
+          Name
+          <input type="text" id="resName" required placeholder="Your name">
+        </label>
+        <div class="form-row-2">
+          <label>
+            Date
+            <input type="date" id="resDate" required>
+          </label>
+          <label>
+            Time (WITA)
+            <input type="time" id="resTime" min="07:30" max="21:00" value="10:00" required>
+          </label>
+        </div>
+        <div class="form-row-2">
+          <label>
+            Guests
+            <select id="resGuests">
+              <option value="1">1 person (Solo WFC)</option>
+              <option value="2" selected>2 people</option>
+              <option value="3-4">3–4 people</option>
+              <option value="5+">5+ people (Group)</option>
+            </select>
+          </label>
+          <label>
+            Preferred Spot
+            <select id="resZone">
+              <option value="Garden Courtyard">🌿 Garden Courtyard</option>
+              <option value="AC Work Lounge">💻 AC Work Lounge</option>
+              <option value="Vinyl & Brew Bar">🎧 Vinyl &amp; Brew Bar</option>
+            </select>
+          </label>
+        </div>
+        <label>
+          Notes (optional)
+          <textarea id="resNotes" rows="2" placeholder="e.g. Need power outlet, or hold 2 Original Salt Breads"></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary btn-full">Request Table</button>
+      </form>
+      <div id="reserveSuccessMsg" class="success-box" hidden></div>
+    </div>
+  </dialog>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360" width="500" height="360">
+  <rect width="500" height="360" fill="#f3ebe0"/>
+  <!-- Leaf shadow -->
+  <ellipse cx="95" cy="95" rx="70" ry="26" transform="rotate(-25 95 95)" fill="#5d6e58" opacity="0.18"/>
+  <ellipse cx="135" cy="65" rx="60" ry="22" transform="rotate(15 135 65)" fill="#5d6e58" opacity="0.14"/>
+  <!-- Iced Oat Latte Glass -->
+  <path d="M135 105 L235 105 L220 285 Q218 298 205 298 L165 298 Q152 298 150 285 Z" fill="#ffffff" stroke="#d5c7b8" stroke-width="3"/>
+  <!-- Oat milk + espresso swirl -->
+  <path d="M144 155 L226 155 L216 284 Q214 292 204 292 L166 292 Q156 292 154 284 Z" fill="#e8d4bc"/>
+  <path d="M144 155 Q185 178 226 155 L223 195 Q185 215 147 195 Z" fill="#7c4b2b" opacity="0.88"/>
+  <!-- Ice cubes -->
+  <rect x="158" y="132" width="24" height="24" rx="5" fill="#ffffff" opacity="0.7" transform="rotate(-12 170 144)"/>
+  <rect x="188" y="128" width="24" height="24" rx="5" fill="#ffffff" opacity="0.7" transform="rotate(14 200 140)"/>
+  <!-- Straw -->
+  <line x1="205" y1="62" x2="185" y2="245" stroke="#b85d3b" stroke-width="6" stroke-linecap="round"/>
+  <!-- Ceramic Pour-Over Cup -->
+  <ellipse cx="345" cy="285" rx="68" ry="18" fill="#ffffff" stroke="#d5c7b8" stroke-width="3"/>
+  <path d="M295 205 L395 205 L382 275 Q379 286 365 286 L325 286 Q311 286 308 275 Z" fill="#faf6f0" stroke="#d5c7b8" stroke-width="3"/>
+  <path d="M392 220 Q416 220 416 242 Q416 264 388 264" fill="none" stroke="#d5c7b8" stroke-width="6"/>
+  <ellipse cx="345" cy="205" rx="48" ry="11" fill="#4a2c1a"/>
+  <!-- Steam -->
+  <path d="M332 182 Q325 162 336 146" fill="none" stroke="#b85d3b" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+  <path d="M358 180 Q365 160 354 144" fill="none" stroke="#b85d3b" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+</svg>
